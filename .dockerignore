@@ -7,3 +7,6 @@ data
 *.sqlite3
 .env
 *.log
+tests
+tools
+.github

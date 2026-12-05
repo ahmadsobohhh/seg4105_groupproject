@@ -1,0 +1,145 @@
+[
+ {
+  "number": 41,
+  "title": "Record deduplication corrupts unicode characters when two jobs run at once",
+  "body": "The record deduplication corrupts unicode characters when two jobs run at once. Some users are affected but a workaround exists. First noticed this morning.",
+  "state": "open",
+  "user": {
+   "login": "qa-runner"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "created_at": "2026-11-21T15:00:00Z",
+  "html_url": "https://github.com/example-org/example-app/issues/41"
+ },
+ {
+  "number": 42,
+  "title": "Slack notifier omits required fields when payloads exceed 1 MB",
+  "body": "The Slack notifier omits required fields when payloads exceed 1 MB. It happens intermittently for a subset of accounts. First noticed this morning.",
+  "state": "open",
+  "user": {
+   "login": "octo-dev"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "created_at": "2026-11-22T15:00:00Z",
+  "html_url": "https://github.com/example-org/example-app/issues/42"
+ },
+ {
+  "number": 43,
+  "title": "Dashboard layout does not render",
+  "body": "The dashboard layout does not render after the CSS refactor. It is a minor annoyance that rarely happens. QA confirmed the behaviour on the latest build.",
+  "state": "open",
+  "user": {
+   "login": "mobile-team"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "created_at": "2026-11-23T15:00:00Z",
+  "html_url": "https://github.com/example-org/example-app/issues/43"
+ },
+ {
+  "number": 44,
+  "title": "Home page runs out of memory after the latest deploy",
+  "body": "The home page runs out of memory after the latest deploy. A few customers reported it this week. Expected the operation to succeed.",
+  "state": "open",
+  "user": {
+   "login": "mobile-team"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "created_at": "2026-11-24T15:00:00Z",
+  "html_url": "https://github.com/example-org/example-app/issues/44"
+ },
+ {
+  "number": 45,
+  "title": "Password storage is vulnerable to SQL injection",
+  "body": "The password storage is vulnerable to SQL injection reproducible with a crafted request. A major feature is broken for a large group of customers. QA confirmed the behaviour on the latest build.",
+  "state": "open",
+  "user": {
+   "login": "octo-dev"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "created_at": "2026-11-25T15:00:00Z",
+  "html_url": "https://github.com/example-org/example-app/issues/45"
+ },
+ {
+  "number": 46,
+  "title": "Cache cluster hangs until the pod is killed when the cache is cold",
+  "body": "The cache cluster hangs until the pod is killed when the cache is cold. It is a minor annoyance that rarely happens. Reproduced twice in staging.",
+  "state": "open",
+  "user": {
+   "login": "qa-runner"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "created_at": "2026-11-26T15:00:00Z",
+  "html_url": "https://github.com/example-org/example-app/issues/46"
+ },
+ {
+  "number": 47,
+  "title": "Tax calculation applies the wrong tax rate",
+  "body": "The tax calculation applies the wrong tax rate for annual plans. Many users are affected and there is no workaround.",
+  "state": "open",
+  "user": {
+   "login": "qa-runner"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "created_at": "2026-11-27T15:00:00Z",
+  "html_url": "https://github.com/example-org/example-app/issues/47"
+ },
+ {
+  "number": 48,
+  "title": "Database migration fails with a foreign key violation",
+  "body": "The database migration fails with a foreign key violation for tables over one million rows. This is a full outage affecting all regions. QA confirmed the behaviour on the latest build.",
+  "state": "open",
+  "user": {
+   "login": "octo-dev"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "created_at": "2026-11-28T15:00:00Z",
+  "html_url": "https://github.com/example-org/example-app/issues/48"
+ },
+ {
+  "number": 49,
+  "title": "Bump dependency versions",
+  "body": "",
+  "state": "open",
+  "user": {
+   "login": "dependabot"
+  },
+  "labels": [],
+  "pull_request": {
+   "url": "..."
+  },
+  "created_at": "2026-11-29T15:00:00Z",
+  "html_url": "https://github.com/example-org/example-app/pull/49"
+ }
+]
