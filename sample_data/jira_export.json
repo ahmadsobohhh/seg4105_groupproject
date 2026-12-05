@@ -1,0 +1,147 @@
+{
+ "startAt": 0,
+ "maxResults": 50,
+ "total": 10,
+ "issues": [
+  {
+   "key": "SEG-101",
+   "fields": {
+    "summary": "Checkout service crashes under load during peak traffic",
+    "description": "The checkout service crashes under load during peak traffic. Many users are affected and there is no workaround.\n{noformat}\n2026-11-28 14:02:11 INFO  CheckoutController - request received\n2026-11-28 14:02:12 ERROR PaymentClient - java.net.SocketTimeoutException: Read timed out after 30000 ms\n2026-11-28 14:02:12 ERROR CheckoutController - Request 8812 failed: HTTP 503\n2026-11-28 14:02:15 FATAL JVM - java.lang.OutOfMemoryError: Java heap space\n{noformat}",
+    "status": {
+     "name": "Open"
+    },
+    "reporter": {
+     "displayName": "QA Bot"
+    },
+    "created": "2026-11-21T09:41:00.000-0500"
+   }
+  },
+  {
+   "key": "SEG-102",
+   "fields": {
+    "summary": "Admin panel leaks a stack trace with secrets reported by a penetration tester",
+    "description": "The admin panel leaks a stack trace with secrets reported by a penetration tester. Key customers are blocked from finishing their work. Reproduced twice in staging.",
+    "status": {
+     "name": "Open"
+    },
+    "reporter": {
+     "displayName": "Support Desk"
+    },
+    "created": "2026-11-22T09:42:00.000-0500"
+   }
+  },
+  {
+   "key": "SEG-103",
+   "fields": {
+    "summary": "Two-factor prompt accepts an expired token",
+    "description": "The two-factor prompt accepts an expired token for newly invited users. A few customers reported it this week. Attached screenshots to the original ticket.",
+    "status": {
+     "name": "Open"
+    },
+    "reporter": {
+     "displayName": "Field Engineer"
+    },
+    "created": "2026-11-23T09:43:00.000-0500"
+   }
+  },
+  {
+   "key": "SEG-104",
+   "fields": {
+    "summary": "CSV export times out on large tables",
+    "description": "The CSV export times out on large tables after the schema change. Users can retry and it usually works the second time. Expected the operation to succeed.",
+    "status": {
+     "name": "Open"
+    },
+    "reporter": {
+     "displayName": "Field Engineer"
+    },
+    "created": "2026-11-24T09:44:00.000-0500"
+   }
+  },
+  {
+   "key": "SEG-105",
+   "fields": {
+    "summary": "Search endpoint drops requests under the load test",
+    "description": "The search endpoint drops requests under the load test. Only one internal user noticed it. Steps to reproduce: open the page, perform the action, observe the result.",
+    "status": {
+     "name": "Open"
+    },
+    "reporter": {
+     "displayName": "QA Bot"
+    },
+    "created": "2026-11-25T09:45:00.000-0500"
+   }
+  },
+  {
+   "key": "SEG-106",
+   "fields": {
+    "summary": "Data warehouse load writes duplicate records",
+    "description": "The data warehouse load writes duplicate records for records created today. A few customers reported it this week. Steps to reproduce: open the page, perform the action, observe the result.",
+    "status": {
+     "name": "Open"
+    },
+    "reporter": {
+     "displayName": "Support Desk"
+    },
+    "created": "2026-11-26T09:46:00.000-0500"
+   }
+  },
+  {
+   "key": "SEG-107",
+   "fields": {
+    "summary": "API gateway crashes under load",
+    "description": "The API gateway crashes under load since autoscaling was enabled. Key customers are blocked from finishing their work. First noticed this morning.",
+    "status": {
+     "name": "Open"
+    },
+    "reporter": {
+     "displayName": "QA Bot"
+    },
+    "created": "2026-11-27T09:47:00.000-0500"
+   }
+  },
+  {
+   "key": "SEG-108",
+   "fields": {
+    "summary": "Password reset expires immediately since the auth service deploy",
+    "description": "The password reset expires immediately since the auth service deploy. It is a minor annoyance that rarely happens. Reproduced twice in staging.",
+    "status": {
+     "name": "Open"
+    },
+    "reporter": {
+     "displayName": "Field Engineer"
+    },
+    "created": "2026-11-10T09:48:00.000-0500"
+   }
+  },
+  {
+   "key": "SEG-109",
+   "fields": {
+    "summary": "Report query loses customer records",
+    "description": "The report query loses customer records since the Postgres upgrade. Users can retry and it usually works the second time.",
+    "status": {
+     "name": "Open"
+    },
+    "reporter": {
+     "displayName": "QA Bot"
+    },
+    "created": "2026-11-11T09:49:00.000-0500"
+   }
+  },
+  {
+   "key": "SEG-110",
+   "fields": {
+    "summary": "Audit log is vulnerable to SQL injection",
+    "description": "The audit log is vulnerable to SQL injection for any authenticated user. Production is down for all customers. Reproduced twice in staging.",
+    "status": {
+     "name": "Open"
+    },
+    "reporter": {
+     "displayName": "Field Engineer"
+    },
+    "created": "2026-11-12T09:50:00.000-0500"
+   }
+  }
+ ]
+}
